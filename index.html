@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Nova Automotive - nationwide vehicle service, maintenance and appointment support.">
+<title>Nova Automotive | Vehicle Service Made Simple</title>
+<style>
+:root{--navy:#0b1930;--navy2:#122744;--red:#e33b36;--red2:#bd2926;--light:#f5f7fa;--white:#fff;--text:#172033;--muted:#697487;--border:#e5e8ed;--green:#12875d;--shadow:0 14px 40px rgba(11,25,48,.11)}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}body{font-family:"Segoe UI",Arial,sans-serif;color:var(--text);background:#fff;line-height:1.5}a{text-decoration:none;color:inherit}button{font:inherit}.top{background:var(--navy);color:#cad4df;font-size:12px}.topin,.nav,.hero-in,.services,.section-in,.footer-in{width:min(1160px,calc(100% - 40px));margin:auto}.topin{min-height:35px;display:flex;justify-content:space-between;align-items:center}.toplinks{display:flex;gap:22px}.top a:hover{color:#fff}header{position:sticky;top:0;z-index:100;background:rgba(255,255,255,.97);border-bottom:1px solid var(--border);backdrop-filter:blur(10px)}.nav{min-height:76px;display:flex;align-items:center;justify-content:space-between}.logo{display:flex;align-items:center;gap:11px}.mark{width:44px;height:44px;border-radius:10px;background:linear-gradient(145deg,var(--red),#ff6859);color:#fff;display:grid;place-items:center;font-weight:900;font-size:23px}.brand{font-size:20px;font-weight:900;letter-spacing:-.5px;color:var(--navy)}.brand span{color:var(--red)}.tag{font-size:10px;color:var(--muted);margin-top:-2px}.navlinks{display:flex;align-items:center;gap:28px;list-style:none}.navlinks a{font-size:14px;font-weight:650;color:#27354a}.navlinks a:hover{color:var(--red)}.navcta{border:1px solid #efb6b3;color:var(--red2);background:#fff;border-radius:8px;padding:10px 16px;font-weight:750;cursor:pointer}.hero{overflow:hidden;background:radial-gradient(circle at 80% 26%,rgba(227,59,54,.12),transparent 25%),linear-gradient(120deg,#fbfcfd,#f4f6f8)}.hero-in{min-height:510px;display:grid;grid-template-columns:1.04fr .96fr;gap:60px;align-items:center}.eyebrow{display:inline-flex;align-items:center;gap:8px;border:1px solid #ead9d7;background:#fff8f7;color:#ad2c28;border-radius:30px;padding:7px 12px;font-size:12px;font-weight:800;margin-bottom:20px}.dot{width:8px;height:8px;border-radius:50%;background:var(--green)}h1{font-size:clamp(40px,5vw,61px);line-height:1.04;letter-spacing:-2.2px;color:var(--navy);max-width:650px}h1 span{color:var(--red)}.lead{max-width:605px;margin-top:22px;color:#566276;font-size:17px;line-height:1.7}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:29px}.primary,.secondary{padding:13px 21px;border-radius:8px;font-weight:750;cursor:pointer}.primary{color:#fff;border:1px solid var(--red);background:var(--red);box-shadow:0 8px 20px rgba(227,59,54,.2)}.secondary{color:var(--navy);background:#fff;border:1px solid #cfd6df}.trust{display:flex;gap:20px;flex-wrap:wrap;margin-top:30px;font-size:13px;color:#566276}.check{color:var(--green);font-weight:900}.visual{position:relative;min-height:420px;display:grid;place-items:center}.circle{position:absolute;width:360px;height:360px;border-radius:50%;background:linear-gradient(145deg,rgba(227,59,54,.12),rgba(11,25,48,.08))}.carcard{position:relative;z-index:2;width:365px;background:#fff;border-radius:20px;padding:26px;box-shadow:0 30px 65px rgba(11,25,48,.18);border:1px solid #edf0f3}.car-top{display:flex;justify-content:space-between;align-items:start}.vehicle{font-size:12px;color:var(--muted)}.carcard h3{font-size:22px;color:var(--navy);margin-top:3px}.badge{font-size:11px;font-weight:800;color:#137253;background:#e8f7f0;padding:6px 9px;border-radius:20px}.car-shape{height:124px;margin:24px 0 19px;border-radius:14px;background:linear-gradient(145deg,#172b46,#071321);display:grid;place-items:center;color:#fff;font-size:58px;overflow:hidden}.service-row{display:flex;justify-content:space-between;align-items:center;padding:13px 0;border-bottom:1px solid var(--border);font-size:13px}.service-row:last-child{border-bottom:0}.service-row span{color:var(--muted)}.services{position:relative;z-index:10;margin-top:-43px;display:grid;grid-template-columns:repeat(4,1fr);background:#fff;border:1px solid var(--border);border-radius:15px;box-shadow:var(--shadow)}.service{padding:24px;border-right:1px solid var(--border)}.service:last-child{border-right:0}.ico{width:42px;height:42px;border-radius:10px;display:grid;place-items:center;background:#fff0ef;color:var(--red);font-size:20px;margin-bottom:12px}.service h3{font-size:16px;color:var(--navy);margin-bottom:4px}.service p{font-size:13px;color:var(--muted)}section.content{padding:88px 20px}.heading{text-align:center;max-width:720px;margin:0 auto 43px}.label{font-size:12px;letter-spacing:1.4px;font-weight:850;color:var(--red);text-transform:uppercase;margin-bottom:8px}.heading h2{font-size:34px;letter-spacing:-1px;color:var(--navy)}.heading p{margin-top:10px;color:var(--muted)}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:19px}.card{border:1px solid var(--border);border-radius:14px;background:#fff;padding:26px;transition:.2s}.card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}.num{font-size:12px;color:var(--red);font-weight:850;margin-bottom:13px}.card h3{color:var(--navy);font-size:19px;margin-bottom:8px}.card p{font-size:14px;color:var(--muted)}.card a{display:inline-block;margin-top:18px;color:var(--red2);font-weight:750;font-size:13px}.appointment{background:var(--navy);color:#fff}.appointment-in{width:min(1100px,calc(100% - 40px));margin:auto;padding:66px 0;display:grid;grid-template-columns:1.1fr .9fr;gap:65px;align-items:center}.appointment h2{font-size:35px;line-height:1.18}.appointment p{color:#c1ccda;margin-top:14px;max-width:590px;line-height:1.7}.steps{display:grid;gap:11px}.step{display:flex;gap:13px;align-items:center;padding:15px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:11px}.stepno{min-width:32px;height:32px;border-radius:50%;display:grid;place-items:center;background:var(--red);font-weight:850}.step strong{display:block;font-size:14px}.step small{color:#c0ccda}.support{background:#f6f8fa}.support-in{display:grid;grid-template-columns:1fr auto;gap:38px;align-items:center}.support h2{font-size:30px;color:var(--navy)}.support p{color:var(--muted);margin-top:8px;max-width:680px}footer{background:#071526;color:#aebaca;padding:50px 20px 25px}.footer-in{display:grid;grid-template-columns:1.7fr 1fr 1fr 1fr;gap:45px}.footer-in h4{color:#fff;font-size:14px;margin-bottom:14px}.footer-in ul{list-style:none}.footer-in li{margin:8px 0;font-size:13px}.footer-copy{font-size:13px;line-height:1.7;max-width:300px;margin-top:14px;color:#8fa0b3}.copyright{width:min(1160px,calc(100% - 40px));margin:34px auto 0;padding-top:19px;border-top:1px solid rgba(255,255,255,.1);display:flex;justify-content:space-between;gap:20px;color:#708399;font-size:11px}.demo-note{font-size:11px;color:#8f9db0;margin-top:5px}
+@media(max-width:900px){.navlinks{display:none}.hero-in{grid-template-columns:1fr;padding:65px 0 105px}.visual{display:none}.services{grid-template-columns:1fr 1fr}.service:nth-child(2){border-right:0}.cards{grid-template-columns:1fr}.appointment-in{grid-template-columns:1fr}.footer-in{grid-template-columns:1fr 1fr}}@media(max-width:600px){.top{display:none}.hero-in{width:calc(100% - 30px)}h1{font-size:41px}.services{grid-template-columns:1fr}.service{border-right:0;border-bottom:1px solid var(--border)}.support-in{grid-template-columns:1fr}.footer-in{grid-template-columns:1fr}.copyright{flex-direction:column}.navcta{display:none}}
+
+/* ==========================
+   NOVA CONTACT LAUNCHER
+   ========================== */
+
+.contact-launcher{
+  position:fixed;
+  right:24px;
+  bottom:24px;
+  z-index:9998;
+  transition:opacity .2s ease;
+}
+
+.contact-launcher.is-hidden{
+  opacity:0;
+  pointer-events:none;
+}
+
+.contact-button{
+  display:flex;
+  align-items:center;
+  gap:10px;
+  padding:14px 20px;
+  border:0;
+  border-radius:28px;
+  background:var(--red);
+  color:#fff;
+  font-weight:750;
+  cursor:pointer;
+  box-shadow:0 8px 25px rgba(11,25,48,.22);
+}
+
+.contact-button:hover{
+  background:var(--red2);
+}
+
+.contact-menu{
+  position:absolute;
+  right:0;
+  bottom:66px;
+  width:260px;
+  padding:10px;
+  background:#fff;
+  border:1px solid var(--border);
+  border-radius:14px;
+  box-shadow:var(--shadow);
+}
+
+.contact-menu[hidden]{
+  display:none;
+}
+
+.contact-title{
+  padding:10px 12px 8px;
+}
+
+.contact-title strong{
+  display:block;
+  color:var(--navy);
+  font-size:15px;
+}
+
+.contact-title small{
+  color:var(--muted);
+  font-size:12px;
+}
+
+.contact-option{
+  width:100%;
+  display:flex;
+  align-items:center;
+  gap:12px;
+  padding:13px 12px;
+  margin-top:5px;
+  border:0;
+  border-radius:10px;
+  background:#fff;
+  color:var(--text);
+  text-align:left;
+  cursor:pointer;
+}
+
+.contact-option:hover{
+  background:var(--light);
+}
+
+.contact-icon{
+  width:38px;
+  height:38px;
+  border-radius:50%;
+  display:grid;
+  place-items:center;
+  background:#fff0ef;
+  color:var(--red);
+  font-size:18px;
+}
+
+.contact-option strong{
+  display:block;
+  color:var(--navy);
+  font-size:14px;
+}
+
+.contact-option small{
+  display:block;
+  color:var(--muted);
+  font-size:11px;
+  margin-top:2px;
+}
+
+/* ==========================
+   HIDE NATIVE LAUNCHERS
+   The Contact us button opens chat and voice instead.
+   ========================== */
+
+#webchatWindowToggleButton,
+.webrtc_widget_call_button{
+  display:none !important;
+}
+
+/* ==========================
+   VOICE WIDGET
+   Hidden until a voice call is started (body.voice-active)
+   ========================== */
+
+.webrtc_widget_content_container{
+  display:none !important;
+  position:fixed !important;
+  right:25px !important;
+  bottom:120px !important;
+  z-index:99998 !important;
+  border-radius:18px !important;
+  border:2px solid var(--red) !important;
+  background:var(--navy) !important;
+  box-shadow:0 10px 25px rgba(0,0,0,.18) !important;
+}
+
+body.voice-active .webrtc_widget_content_container{
+  display:flex !important;
+}
+
+body:not(.voice-active) .webrtc_widget_outer_wrapper{
+  display:none !important;
+}
+
+.webrtc_widget_avatar svg circle,
+.webrtc_widget_avatar svg path{
+  stroke:var(--red) !important;
+}
+
+.webrtc_widget_agent_name,
+.webrtc_widget_content{
+  color:#fff !important;
+}
+
+/* Keep the transcript above the voice controls so it never covers them */
+
+.webrtc_widget_transcript_section{
+  position:fixed !important;
+  right:25px !important;
+  bottom:210px !important;
+  width:min(360px, calc(100vw - 50px)) !important;
+  max-height:calc(100vh - 250px) !important;
+  overflow:hidden !important;
+  z-index:99997 !important;
+  pointer-events:auto !important;
+}
+
+.webrtc_widget_transcript_wrapper,
+.webrtc_transcript_container{
+  max-height:calc(100vh - 250px) !important;
+  overflow-y:auto !important;
+}
+
+@media(max-width:768px){
+  .contact-launcher{right:16px;bottom:16px}
+  .contact-menu{width:min(260px, calc(100vw - 32px))}
+  .webrtc_widget_content_container{right:15px !important;bottom:105px !important;max-width:220px !important}
+  .webrtc_widget_transcript_section{right:15px !important;bottom:195px !important;width:min(220px, calc(100vw - 30px)) !important;max-height:calc(100vh - 230px) !important}
+  .webrtc_widget_transcript_wrapper,.webrtc_transcript_container{max-height:calc(100vh - 230px) !important}
+}
+
+</style>
+</head>
+<body>
+<div class="top"><div class="topin"><div>Drivers &nbsp; | &nbsp; Fleet Services</div><div class="toplinks"><a href="#support">Support</a><a href="#locations">Service Centres</a><a href="#">EN</a></div></div></div>
+<header><div class="nav"><a class="logo" href="#"><div class="mark">N</div><div><div class="brand">Nova <span>Automotive</span></div><div class="tag">National Vehicle Service</div></div></a><ul class="navlinks"><li><a href="#services">Services</a></li><li><a href="#appointments">Appointments</a></li><li><a href="#locations">Locations</a></li><li><a href="#fleet">Fleet</a></li><li><a href="#support">Support</a></li></ul><a class="navcta" href="#appointments">Manage Appointment</a></div></header>
+<main>
+<section class="hero"><div class="hero-in"><div><div class="eyebrow"><span class="dot"></span> Nationwide automotive care</div><h1>Vehicle service that keeps you <span>moving.</span></h1><p class="lead">From routine maintenance to seasonal service, Nova Automotive makes it easy to book, change or check your appointment at service centres across the country. Need help? Our virtual assistant is available around the clock.</p><div class="actions"><a class="primary" href="#appointments">Book a Service</a><a class="secondary" href="#support">Get Support</a></div><div class="trust"><div><span class="check">✓</span> Multi-location service</div><div><span class="check">✓</span> Appointment support 24/7</div><div><span class="check">✓</span> Service history access</div></div></div><div class="visual"><div class="circle"></div><div class="carcard"><div class="car-top"><div><div class="vehicle">MY VEHICLE</div><h3>2023 Nova CX</h3></div><div class="badge">● Ready</div></div><div class="car-shape">▰</div><div class="service-row"><span>Next service</span><strong>Oil & filter</strong></div><div class="service-row"><span>Odometer</span><strong>42,180 km</strong></div><div class="service-row"><span>Service status</span><strong>Up to date</strong></div></div></div></div></section>
+<div class="services" id="services"><div class="service"><div class="ico">◷</div><h3>Maintenance</h3><p>Oil changes, inspections and scheduled maintenance.</p></div><div class="service"><div class="ico">◉</div><h3>Tires & Brakes</h3><p>Seasonal tires, rotations and brake service.</p></div><div class="service"><div class="ico">⚙</div><h3>Diagnostics & Repair</h3><p>Vehicle diagnostics and expert repair services.</p></div><div class="service"><div class="ico">⌖</div><h3>Service Centres</h3><p>Find a Nova Automotive location near you.</p></div></div>
+<section class="content" id="appointments"><div class="section-in"><div class="heading"><div class="label">Service appointments</div><h2>Your appointment, on your schedule.</h2><p>Book maintenance, make a change to an existing appointment or quickly check your service details.</p></div><div class="cards"><article class="card"><div class="num">01 · BOOK</div><h3>Book a new appointment</h3><p>Select your vehicle, required service, preferred location, date and time.</p><a href="#support" data-action="chat">Book service →</a></article><article class="card"><div class="num">02 · MODIFY</div><h3>Change an appointment</h3><p>Reschedule or update an upcoming booking without calling the service centre.</p><a href="#support" data-action="chat">Manage appointment →</a></article><article class="card"><div class="num">03 · CHECK</div><h3>Check appointment details</h3><p>Confirm your appointment date, time, location and requested vehicle services.</p><a href="#support" data-action="chat">Check appointment →</a></article></div></div></section>
+<section class="appointment"><div class="appointment-in"><div><div class="label" style="color:#ff7b72">Voice-first assistance</div><h2>Simply tell Nova what your vehicle needs.</h2><p>Nova Automotive's conversational experience is designed for drivers who want fast service without navigating complex menus. Start a voice conversation or use web chat to book, modify or check a service appointment.</p><a class="primary" style="display:inline-block;margin-top:23px" href="#support" data-action="menu">Contact Nova</a><div class="demo-note">Capstone demonstration experience powered by Cognigy.</div></div><div class="steps"><div class="step"><div class="stepno">1</div><div><strong>Tell us what you need</strong><small>Book, modify or check an appointment.</small></div></div><div class="step"><div class="stepno">2</div><div><strong>Identify your vehicle and location</strong><small>Nova guides the conversation naturally.</small></div></div><div class="step"><div class="stepno">3</div><div><strong>Confirm your service</strong><small>Review the appointment details before completing.</small></div></div></div></div></section>
+<section class="content support" id="support"><div class="section-in support-in"><div><div class="label">Customer support</div><h2>Need help with your vehicle service?</h2><p>Use the Contact us button on this page to chat or talk with Nova. Nova can help with appointment booking, appointment changes and appointment status inquiries.</p></div><a class="primary" href="#">Customer Help Centre</a></div></section>
+<section class="content" id="locations"><div class="section-in"><div class="heading"><div class="label">Nationwide service</div><h2>Professional vehicle care, wherever the road takes you.</h2><p>Nova Automotive connects customers with service centres across the country through one consistent appointment experience.</p></div><div class="cards"><article class="card"><div class="num">SERVICE</div><h3>Local service centres</h3><p>Choose the most convenient centre when scheduling your appointment.</p></article><article class="card"><div class="num">CUSTOMER</div><h3>Connected service history</h3><p>A consistent customer experience designed around vehicle and appointment information.</p></article><article class="card" id="fleet"><div class="num">BUSINESS</div><h3>Fleet support</h3><p>Scalable service coordination for organizations managing multiple vehicles.</p></article></div></div></section>
+</main>
+<footer><div class="footer-in"><div><div class="logo"><div class="mark">N</div><div><div class="brand" style="color:#fff">Nova <span>Automotive</span></div><div class="tag">National Vehicle Service</div></div></div><p class="footer-copy">Convenient vehicle maintenance and service support, with a nationally scalable customer experience.</p></div><div><h4>Services</h4><ul><li>Maintenance</li><li>Tires & Brakes</li><li>Diagnostics</li><li>Repairs</li></ul></div><div><h4>Appointments</h4><ul><li>Book Service</li><li>Modify Booking</li><li>Check Appointment</li><li>Service Centres</li></ul></div><div><h4>Company</h4><ul><li>About Nova</li><li>Fleet Services</li><li>Customer Support</li><li>Privacy</li></ul></div></div><div class="copyright"><span>© 2026 Nova Automotive. Capstone demonstration site.</span><span>Privacy · Terms · Accessibility</span></div></footer>
+
+<!-- NOVA CONTACT LAUNCHER -->
+
+<div class="contact-launcher" id="contactLauncher">
+
+  <div id="contactMenu" class="contact-menu" hidden>
+    <div class="contact-title">
+      <strong>How can we help?</strong>
+      <small>Choose how you'd like to connect.</small>
+    </div>
+
+    <button class="contact-option" type="button" data-action="chat">
+      <span class="contact-icon">💬</span>
+      <span>
+        <strong>Chat with us</strong>
+        <small>Start a conversation with Nova</small>
+      </span>
+    </button>
+
+    <button class="contact-option" type="button" data-action="voice">
+      <span class="contact-icon">☎</span>
+      <span>
+        <strong>Talk to us</strong>
+        <small>Start a voice conversation with Nova</small>
+      </span>
+    </button>
+  </div>
+
+  <button id="contactButton" class="contact-button" type="button"
+          aria-expanded="false" aria-controls="contactMenu">
+    💬 Contact us
+  </button>
+
+</div>
+
+<!-- Cognigy (versions pinned so a new release can't change the widget markup unexpectedly) -->
+
+<script src="https://github.com/Cognigy/Webchat/releases/download/v3.54.0/webchat.js"></script>
+<script src="https://github.com/Cognigy/click-to-call-widget/releases/download/0.1.1/webRTCWidget.js"></script>
+
+<script>
+
+const WEBCHAT_URL = "https://endpoint-trial.cognigy.ai/6f5bae8f55b8e9f9ece46dfcb77795f68cf7eab45cec66a6644630dcec92db69";
+const VOICE_URL = "https://endpoint-trial.cognigy.ai/f63f5917b4d55b8229c42296a7899a0bb3f1b12367a15b4e0a7a38d7b3460d7d";
+
+const launcher = document.getElementById("contactLauncher");
+const contactMenu = document.getElementById("contactMenu");
+const contactButton = document.getElementById("contactButton");
+
+let chatOpen = false;
+let voiceActive = false;
+let inCall = false;
+let voiceTimer = null;
+
+/* ==========================
+   CONTACT LAUNCHER
+   ========================== */
+
+// Hide the launcher while chat or voice is open so it never sits on top of them
+function updateLauncher(){
+    launcher.classList.toggle("is-hidden", chatOpen || voiceActive);
+}
+
+function setMenu(open){
+    contactMenu.hidden = !open;
+    contactButton.setAttribute("aria-expanded", String(open));
+}
+
+contactButton.addEventListener("click", () => setMenu(contactMenu.hidden));
+
+document.addEventListener("keydown", e => {
+    if(e.key === "Escape" && !contactMenu.hidden){
+        setMenu(false);
+        contactButton.focus();
+    }
+});
+
+/* ==========================
+   CHAT
+   ========================== */
+
+const webchatReady = initWebchat(WEBCHAT_URL).then(webchat => {
+
+    webchat.registerAnalyticsService(event => {
+
+        switch(event.type){
+            case "webchat/open":
+                chatOpen = true;
+                break;
+            case "webchat/close":
+            case "webchat/minimize":
+                chatOpen = false;
+                break;
+        }
+
+        updateLauncher();
+    });
+
+    return webchat;
+});
+
+async function openChat(){
+
+    setMenu(false);
+
+    const webchat = await webchatReady;
+
+    // open() toggles, so only call it while the chat is closed
+    if(!chatOpen){
+        webchat.open();
+    }
+
+    webchat.startConversation();
+}
+
+/* ==========================
+   VOICE
+   ========================== */
+
+function setVoiceActive(active){
+    voiceActive = active;
+    document.body.classList.toggle("voice-active", active);
+    updateLauncher();
+}
+
+function onCallStarted(){
+    inCall = true;
+    clearTimeout(voiceTimer);
+    setVoiceActive(true);
+}
+
+function onCallEnded(){
+    inCall = false;
+    setVoiceActive(false);
+}
+
+function startVoice(){
+
+    setMenu(false);
+
+    const callButton = document.querySelector(".webrtc_widget_call_button");
+
+    if(!callButton){
+        return;
+    }
+
+    setVoiceActive(true);
+    callButton.click();
+
+    // Hand the page back if no call starts, e.g. when the consent dialog is declined
+    clearTimeout(voiceTimer);
+    voiceTimer = setTimeout(() => {
+        if(!inCall){
+            setVoiceActive(false);
+        }
+    }, 60000);
+}
+
+/* Fallback when the widget API is unavailable: watch for the call controls */
+function watchCallControls(){
+
+    let seen = false;
+
+    new MutationObserver(() => {
+
+        const active = Boolean(document.querySelector('[aria-label="End call"]'));
+
+        if(active && !seen){
+            seen = true;
+            onCallStarted();
+        }else if(!active && seen){
+            seen = false;
+            onCallEnded();
+        }
+
+    }).observe(document.body, { childList:true, subtree:true, attributes:true, attributeFilter:["aria-label"] });
+}
+
+if(window.initWebRTCWidget){
+
+    Promise.resolve(window.initWebRTCWidget(VOICE_URL, {
+        ui:{ labels:{ callButton:"Talk to Nova", endButton:"End call", listenLabel:"Nova is listening" } }
+    })).then(widget => {
+
+        if(!widget || typeof widget.on !== "function"){
+            watchCallControls();
+            return;
+        }
+
+        widget.on("newRTCSession", event => {
+
+            const session = event && typeof event.on === "function" ? event : event && event.session;
+
+            onCallStarted();
+
+            if(session){
+                ["ended", "failed", "terminated"].forEach(name => session.on(name, onCallEnded));
+            }
+        });
+
+    }).catch(watchCallControls);
+}
+
+/* ==========================
+   BUTTONS
+   ========================== */
+
+document.addEventListener("click", e => {
+
+    const trigger = e.target.closest("[data-action]");
+
+    if(!trigger){
+        // Close the menu on any click outside the launcher
+        if(!contactMenu.hidden && !launcher.contains(e.target)){
+            setMenu(false);
+        }
+        return;
+    }
+
+    e.preventDefault();
+
+    if(trigger.dataset.action === "chat"){
+        openChat();
+    }else if(trigger.dataset.action === "voice"){
+        startVoice();
+    }else if(trigger.dataset.action === "menu"){
+        setMenu(true);
+        contactButton.focus();
+    }
+});
+
+</script>
+
+</body>
+</html>
